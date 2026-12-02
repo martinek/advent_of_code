@@ -4,6 +4,12 @@
 
 <!-- stars -->
 
+## 2026: 4 ★
+
+[![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](src/2026/01.ts)
+[![Day](https://badgen.net/badge/02/%E2%98%85%E2%98%85/green)](src/2026/02.ts)
+
+
 ## 2025: 24 ★
 
 [![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](src/2025/01.ts)
